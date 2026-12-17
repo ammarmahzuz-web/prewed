@@ -1,0 +1,6 @@
+{
+  "name": "Nadira & Rafi — Undangan Pernikahan",
+  "description": "Undangan pernikahan digital interaktif bergaya cat air romantis dengan animasi pintu gerbang, kisah cinta, galeri foto, amplop digital, dan buku ucapan RSVP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
